@@ -3,6 +3,7 @@ import LoungefestLogo from '../logo/LoungefestLogo.astro';
 import LavaLamp from '../visuals/LavaLamp.astro';
 import Button from '../ui/Button.astro';
 import fetchApi from '../../lib/strapi';
+import { TICKET_SHOP_URL } from '../../lib/tickets';
 
 interface Props {
     showTicketButton?: boolean;
@@ -83,7 +84,7 @@ const currentYear = global?.currentYear ?? new Date().getFullYear();
 
             {showTicketButton && (
                 <div>
-                    <Button href="/kaarten" variant="outline" size="lg">
+                    <Button href={TICKET_SHOP_URL} variant="outline" size="lg">
                         Kaarten kopen
                     </Button>
                 </div>

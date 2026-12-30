@@ -5,6 +5,7 @@ import Button from '../components/ui/Button.astro';
 import { Image } from 'astro:assets';
 import heroImage from '../assets/images/lf-hero.jpg';
 import fetchApi from '../lib/strapi';
+import { TICKET_SHOP_URL } from '../lib/tickets';
 import { marked } from 'marked';
 
 const renderer = new marked.Renderer();
@@ -129,7 +130,7 @@ const infos = (await Promise.all(
                     <h2 class="font-display text-6xl md:text-8xl font-bold mb-8 text-magenta">
                         Verkocht?
                     </h2>
-                    <Button href="/kaarten" variant="outline" size="xl">
+                    <Button href={TICKET_SHOP_URL} variant="outline" size="xl">
                         Kaarten kopen
                     </Button>
                 </div>
