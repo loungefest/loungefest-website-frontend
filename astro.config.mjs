@@ -10,6 +10,8 @@ export default defineConfig({
   site: 'https://www.loungefest.nl',
   base: process.env.BASE_PATH || '/',
   integrations: [vue()],
+  // Astro 7 strips whitespace between inline elements by default; keep the spaces
+  compressHTML: true,
 
   vite: {
     plugins: [tailwindcss()]
