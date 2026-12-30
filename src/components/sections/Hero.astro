@@ -4,6 +4,7 @@ import LoungefestLogoBlock from '../logo/LoungefestLogoBlock.astro';
 import Button from '../ui/Button.astro';
 import heroImage from '../../assets/images/lf-hero.jpg';
 import fetchApi from '../../lib/strapi';
+import { TICKET_SHOP_URL } from '../../lib/tickets';
 import { marked } from 'marked';
 
 interface StrapiHeader {
@@ -52,7 +53,7 @@ const title = header?.title ?? "17 & 18 juli 2026";
 const subTitle = header?.subTitle ?? "Oosterduinse Meer - Noordwijkerhout";
 const description = await marked.parse(extractText(header?.description) || "Welkom bij Loungefest, hét festival waar muziek, sfeer en gezelligheid samenkomen in het hart van Noordwijkerhout! Laat je meevoeren door relaxte loungemuziek, zomerse beats en live acts terwijl je geniet van een ongedwongen festivalsfeer.");
 const buttonText = header?.buttonText ?? "Kaarten kopen";
-const buttonLink = header?.buttonLink ?? "/kaarten";
+const buttonLink = header?.buttonLink ?? TICKET_SHOP_URL;
 const buttonEnabled = header?.buttonEnabled ?? true;
 const showTicketButton = global?.showTicketButton ?? true;
 ---
