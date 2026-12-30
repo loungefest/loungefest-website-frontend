@@ -10,14 +10,14 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.6",
-    "@astrojs/vue": "^5.1.4",
-    "@tailwindcss/vite": "^4.2.0",
-    "astro": "^5.17.1",
-    "marked": "^17.0.4",
-    "swiper": "^12.1.2",
-    "tailwindcss": "^4.2.0",
-    "typescript": "^5.9.3",
-    "vue": "^3.5.28"
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/vue": "^7.1.7",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.5",
+    "marked": "^18.4.5",
+    "swiper": "^14.5.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vue": "^3.5.48"
   }
 }
